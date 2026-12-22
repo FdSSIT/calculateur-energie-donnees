@@ -1,6 +1,6 @@
 {
  "version": 1,
- "miseAJour": "2026-11-03",
+ "miseAJour": "2026-12-22",
  "region": "Bruxelles",
  "source": "CREG",
  "references": {
@@ -926,53 +926,53 @@
   },
   {
    "mois": "2026-08",
-   "mazout": null,
-   "elec_comm": null,
+   "mazout": 2078.33,
+   "elec_comm": 40.53,
    "elec_social": 24.927,
    "elec_jour": 26.797,
    "elec_nuit": 23.328,
-   "gaz_comm": null,
+   "gaz_comm": 10.58,
    "gaz_social": 5.458
   },
   {
    "mois": "2026-09",
-   "mazout": null,
-   "elec_comm": null,
+   "mazout": 2334.76,
+   "elec_comm": 42.81,
    "elec_social": 24.927,
    "elec_jour": 26.797,
    "elec_nuit": 23.328,
-   "gaz_comm": null,
+   "gaz_comm": 11.59,
    "gaz_social": 5.458
   },
   {
    "mois": "2026-10",
-   "mazout": null,
-   "elec_comm": null,
-   "elec_social": null,
-   "elec_jour": null,
-   "elec_nuit": null,
-   "gaz_comm": null,
-   "gaz_social": null
+   "mazout": 2438.63,
+   "elec_comm": 47.3,
+   "elec_social": 26.851,
+   "elec_jour": 26.851,
+   "elec_nuit": 25.66,
+   "gaz_comm": 13.06,
+   "gaz_social": 6.082
   },
   {
    "mois": "2026-11",
-   "mazout": null,
-   "elec_comm": null,
-   "elec_social": null,
-   "elec_jour": null,
-   "elec_nuit": null,
-   "gaz_comm": null,
-   "gaz_social": null
+   "mazout": 2213.06,
+   "elec_comm": 48.83,
+   "elec_social": 26.851,
+   "elec_jour": 26.851,
+   "elec_nuit": 25.66,
+   "gaz_comm": 14.3,
+   "gaz_social": 6.082
   },
   {
    "mois": "2026-12",
    "mazout": null,
    "elec_comm": null,
-   "elec_social": null,
-   "elec_jour": null,
-   "elec_nuit": null,
+   "elec_social": 26.851,
+   "elec_jour": 26.851,
+   "elec_nuit": 25.66,
    "gaz_comm": null,
-   "gaz_social": null
+   "gaz_social": 6.082
   }
  ]
 }
